@@ -1,2 +1,7 @@
-# Maudyklu-vandens-kokybes-analize
-Statistinių hipotezių naudojimas nustatant, nuo ko priklauso maudyklų vandens kokybė, naudojant programavimo kalbą „Python“
+Šiame projekte buvo pasirinktas duomenų rinkinys iš Higienos instituto (2021-2023 m. laikotarpis), kurioje yra su maudyklomis ir jų užterštumu susiję kintamieji: mėginio paėmimo data, dviejų rūšių bakterijų skaičius, vandens kokybės klasė (pagrindinis kintamasis), laikotarpis, kada buvo paimtas mėginys, ir panašiai.
+
+Buvo išsikelti tam tikri probleminiai klausimai, į kuriuos padėjo atsakyti statistinių hipotezių tikrinimas. Jų buvo dvi rūšys:
+- hipotezė apie dviejų vidurkių lygybę (Stjudento t testas), pavyzdžiui, reikėjo patikrinti, ar bakterijų skaičiaus vidurkis sutampa 2021 ir 2023 m.;
+- hipotezė apie požymių nepriklausomumą (chi-kvadrato testas), pavyzdžiui, reikėjo patikrinti, ar vandens kokybės klasė priklauso nuo mėginio paėmimo metų.
+
+Programavimo kalboje „Python“ yra biblioteka „stats“, kurioje yra pakankamai daug funkcijų, skirtų statistiniams testams ar kitiems metodams atlikti. Tarp jų buvo ir šiuo atveju naudojamos funkcijos „ttest_ind()“ ir „chi2_contingency“. Šiame projekte galima rasti ne tik šių funkcijų pritaikymą, bet ir pakankamai išsamų teorinį pagrindimą, kaip veikia vienos ar kitos rūšies hipotezės ir kas vyksta statistinių funkcijų „viduje“. Siekiant parodyti teorijos ir praktikos ryšį, hipotezėms tikrinti buvo naudojamos ne tik standartinės anksčiau išvardintos „Python“ funkcijos, bet ir autoriaus parašytos funkcijos, kuriose naudojamos teorinės formulės statistikai apskaičiuoti, kritinei sričiai sudaryti ir panašiai.
